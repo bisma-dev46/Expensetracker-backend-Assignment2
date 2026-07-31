@@ -7,7 +7,8 @@ Full-stack Personal Expense Tracker built with Node.js, Express, the `fs` module
 
 
 ## screenshot
-See screenshot.png in this folder for the running app.
+![Project Screenshot](screenshot.png)
+
 
 
 
